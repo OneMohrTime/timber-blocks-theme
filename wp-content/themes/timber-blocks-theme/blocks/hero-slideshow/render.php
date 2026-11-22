@@ -12,7 +12,7 @@
 // Variables
 $context = Timber::context();
 $slides = get_field('swiper_slides');
-$normalized_slides = [];
+$swiper_slides = [];
 
 // Block data
 if (!is_array($slides)) {
@@ -36,9 +36,9 @@ foreach ($slides as $slide) {
         'alt' => get_post_meta($image_id, '_wp_attachment_image_alt', true),
         'webp' => $image_mime_type === 'image/webp' ? ($image_srcset ?: $image_src[0]) : null,
     ] : null;
-    $normalized_slides[] = $slide;
+    $swiper_slides[] = $slide;
 }
-$slides = $normalized_slides;
+$slides = $swiper_slides;
 
 // Block fields
 $context['ID'] = $post_id;
