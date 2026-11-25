@@ -9,7 +9,7 @@
 
 {# -- Component Template -- #}
 
-<section class="c-banner is-{{ section.layout }}{{ blockAlign is not empty and section.layout in ['image', 'video'] ? ' u-' ~ blockAlign : '' }}">
+<section class="c-banner is-{{ section.layout }}{{ blockAlign is not empty and section.layout in ['image', 'video'] ? ' u-' ~ blockAlign : '' }}" id="section-{{ ID }}">
 
     <article class="c-banner__text{{ textAlign ? ' u-' ~ textAlign : '' }}">
 
@@ -65,7 +65,7 @@
                     alt: section.image.alt|default(null),
                     webp: section.image.webp|default(null)
                 },
-                classes: 'c-media__image',
+                classes: 'c-banner__image',
             } only %}
 
         {% endif %}
