@@ -1,0 +1,23 @@
+{
+  "name": "onemohrtime/text",
+  "title": "Text",
+  "description": "A text section with a headline, supporting content, and buttons.",
+  "category": "text",
+  "icon": "editor-paragraph",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/text-style.css",
+  "textdomain": "onemohrtime"
+}

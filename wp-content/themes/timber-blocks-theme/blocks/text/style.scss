@@ -1,6 +1,9 @@
 /* ==========================================================================
-    Section: Text Content
+    Text
 ========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+@use "sass:color";
 
 .o-section.is-content {
     @include padding();
