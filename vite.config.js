@@ -9,10 +9,11 @@ export default defineConfig({
         app: 'wp-content/themes/timber-blocks-theme/src/scripts/app.js',
         'app-style': 'wp-content/themes/timber-blocks-theme/src/styles/app.scss',
         editor: 'wp-content/themes/timber-blocks-theme/src/styles/editor.scss',
-        'hero-banner-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-banner/index.js',
+        // 'hero-banner-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-banner/index.js',
         'hero-banner-style': 'wp-content/themes/timber-blocks-theme/blocks/hero-banner/style.scss',
-        'hero-slideshow-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/index.js',
+        // 'hero-slideshow-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/index.js',
         'hero-slideshow-style': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/style.scss',
+        'text-block-style': 'wp-content/themes/timber-blocks-theme/blocks/text/style.scss',
       },
       output: {
         entryFileNames: 'js/[name].js',
