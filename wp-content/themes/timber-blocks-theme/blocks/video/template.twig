@@ -1,0 +1,46 @@
+{# -- Component Variables -- #}
+
+{% set section = {
+    type: (embedBg == 'embed') ? 'is-video' : 'is-bg-video'
+} %}
+
+{# -- Component Template -- #}
+
+<section class="o-section {{ section.type }}">
+    {% switch embedBg %}
+
+        {# Background Video #}
+        {% case 'bg' %}
+            <figure class="c-video {{ aspectRatio != 'none' ? 'u-ratio u-' ~ aspectRatio : '' }}">
+                {% include '_elements/video.twig' with {
+                    params: {
+                        src: videoFile,
+                        autoplay: true,
+                        loop: true,
+                        muted: true,
+                        playsinline: true,
+                        preload: 'auto'
+                    }
+                } only %}
+
+                {% if watchLink %}
+                    <div class="c-video__link">
+                        {% include '_elements/button.twig' with {
+                            params: {
+                                url: watchLink,
+                                text: 'Watch Video',
+                                target: '_blank'
+                            }
+                        } only %}
+                    </div>
+                {% endif %}
+            </figure>
+
+        {# Embedded Video #}
+        {% default %}
+            <figure class="{{ aspectRatio != 'none' ? 'u-ratio u-' ~ aspectRatio : '' }}">
+                {{ videoLink|raw }}
+            </figure>
+
+    {% endswitch %}
+</section>

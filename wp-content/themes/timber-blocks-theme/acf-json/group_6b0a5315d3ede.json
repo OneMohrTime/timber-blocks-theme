@@ -1,0 +1,172 @@
+{
+    "key": "group_6b0a5315d3ede",
+    "title": "Block: Video",
+    "fields": [
+        {
+            "key": "field_6b0a536ff6671",
+            "label": "Embed or Background",
+            "name": "embed_bg",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "embed": "Embedded (YouTube, Vimeo, etc.)",
+                "bg": "Background Video"
+            },
+            "default_value": "embed",
+            "return_format": "value",
+            "schema_property": "",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 0,
+            "layout": "vertical",
+            "save_other_choice": 0
+        },
+        {
+            "key": "field_6b0a55b70d1fb",
+            "label": "Aspect Ratio",
+            "name": "aspect_ratio",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "Original",
+                "1:1": "Square (1:1)",
+                "3:4": "Portrait (3:4)",
+                "4:3": "Landscape (4:3)",
+                "16:9": "Widescreen (16:9)",
+                "3:2": "35mm (3:2)",
+                "2:1": "Univisium (2:1)",
+                "32:9": "Super ultrawide (32:9)"
+            },
+            "default_value": "16:9",
+            "return_format": "value",
+            "multiple": 0,
+            "schema_property": "",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6b0a5404f6672",
+            "label": "Video Link",
+            "name": "video_link",
+            "aria-label": "",
+            "type": "oembed",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6b0a536ff6671",
+                        "operator": "==",
+                        "value": "embed"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "width": "",
+            "height": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_6b0a5316d3ae7",
+            "label": "Video File",
+            "name": "video_file",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6b0a536ff6671",
+                        "operator": "==",
+                        "value": "bg"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_size": "",
+            "max_size": 10,
+            "mime_types": "mp4, ogg, ogv, webm",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_6b0a541df6673",
+            "label": "Watch Link",
+            "name": "watch_link",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Paste link to watch video playing in the background",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6b0a536ff6671",
+                        "operator": "==",
+                        "value": "bg"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "allow_in_bindings": 1,
+            "placeholder": "Optional"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "onemohrtime\/video"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1795839766
+}

@@ -2,22 +2,32 @@
 
 {% set this = {
     video: params.src|default(null),
-    ratio: params.ratio|default('16:9'),
-    poster: params.thumbnail ?? null,
-    autoplay: params.autoplay ?? null,
-    controls: params.controls ?? null
+    ratio: params.ratio|default(null),
+    poster: params.thumbnail|default(null),
+    autoplay: params.autoplay|default(true),
+    controls: params.controls|default(false),
+    loop: params.loop|default(true),
+    muted: params.muted|default(true),
+    playsinline: params.playsinline|default(true),
+    preload: params.preload|default('metadata'),
+    attr: params.attr|default(null),
+    classes: classes|default(null)
 } %}
 
 {# -- Component Template -- #}
 
-{% if this.video %}
-<div class="c-video u-ratio u-{{ this.ratio }}">
-    {% set videoPoster = get_image(this.poster) %}
-
-    <video width="{{ this.video.width }}" height="{{ this.video.height }}" class="c-video__media"{% if this.controls == true %} controls{% endif %}{% if this.autoplay == true %} autoplay preload="auto" playsinline loop="true" muted{% else %} preload="none"{% endif %}{% if videoPoster %} poster="{{ videoPoster.src('medium') }}{% endif %}">
-        <source src="{{ this.video.url }}" type="{{ this.video.mime_type }}">
-        Your browser does not support the video tag.
-    </video>
-
-</div>
-{% endif %}
+<video
+    width="{{ this.video.width|default(null) }}"
+    height="{{ this.video.height|default(null) }}"
+    class="c-video__media{% if this.classes %} {{ this.classes|trim }}{% endif %}"
+    {% if this.controls %}controls{% endif %}
+    {% if this.autoplay %}autoplay{% endif %}
+    {% if this.loop %}loop{% endif %}
+    {% if this.muted %}muted{% endif %}
+    {% if this.playsinline %}playsinline{% endif %}
+    preload="{{ this.preload }}"
+    {% if videoPoster %}poster="{{ videoPoster.src('medium') }}"{% endif %}
+>
+    <source src="{{ this.video.url }}" type="{{ this.video.mime_type|default(this.video.mime) }}">
+    Your browser does not support the video tag.
+</video>

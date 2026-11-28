@@ -1,0 +1,23 @@
+{
+  "name": "onemohrtime/video",
+  "title": "Video",
+  "description": "A video section.",
+  "category": "media",
+  "icon": "format-video",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/video-block-style.css",
+  "textdomain": "onemohrtime"
+}
