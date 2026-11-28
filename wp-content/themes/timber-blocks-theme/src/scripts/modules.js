@@ -23,7 +23,7 @@ export { default as Parallax } from '../../blocks/image';
 // export { default as Scroll } from './modules/Scroll';
 // export { default as SwiperCards } from './modules/SwiperCards';
 // export { default as SwiperGallery } from './modules/SwiperGallery';
-export { default as SwiperHero } from './modules/SwiperHero';
+export { default as SwiperHero } from '../../blocks/hero-slideshow';
 // export { default as SwiperQuotes } from './modules/SwiperQuotes';
 // export { default as SwiperSlides } from './modules/SwiperSlides';
 // export { default as Tabs } from './modules/Tabs';

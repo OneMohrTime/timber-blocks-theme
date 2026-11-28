@@ -40,6 +40,7 @@ $context['image'] = $image_src ? [
     'srcset' => $image_srcset ?: '',
     'sizes' => wp_get_attachment_image_sizes($image_id, 'medium') ?: '',
     'alt' => get_post_meta($image_id, '_wp_attachment_image_alt', true),
+    'caption' => wp_get_attachment_caption($image_id) ?: '',
     'webp' => $image_mime_type === 'image/webp' ? ($image_srcset ?: $image_src[0]) : null,
 ] : null;
 $context['video'] = get_field('video');
