@@ -1,0 +1,22 @@
+{
+  "name": "onemohrtime/image",
+  "title": "Image",
+  "category": "media",
+  "icon": "format-image",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/image-block-style.css",
+  "textdomain": "onemohrtime"
+}

@@ -14,6 +14,7 @@ export default defineConfig({
         // 'hero-slideshow-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/index.js',
         'hero-slideshow-style': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/style.scss',
         'text-block-style': 'wp-content/themes/timber-blocks-theme/blocks/text/style.scss',
+        'image-block-style': 'wp-content/themes/timber-blocks-theme/blocks/image/style.scss',
       },
       output: {
         entryFileNames: 'js/[name].js',

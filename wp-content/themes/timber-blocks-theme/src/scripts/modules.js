@@ -19,6 +19,7 @@ export { default as Example } from './modules/Example';
 // export { default as Masonry } from './modules/Masonry';
 // export { default as Navigation } from './modules/Navigation';
 // export { default as Parallax } from './modules/Parallax';
+export { default as Parallax } from '../../blocks/image';
 // export { default as Scroll } from './modules/Scroll';
 // export { default as SwiperCards } from './modules/SwiperCards';
 // export { default as SwiperGallery } from './modules/SwiperGallery';

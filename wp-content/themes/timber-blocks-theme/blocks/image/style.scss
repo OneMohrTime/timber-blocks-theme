@@ -1,0 +1,54 @@
+/* ==========================================================================
+    Image Block
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+@use "sass:color";
+
+.o-section.is-image {
+    @include padding();
+
+    &.is-full-width {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /**
+     * === CAPTION ===
+     */
+
+    .c-caption {
+        margin-top: $small-spacing;
+        font-size: $font-meta;
+        color: $gray--lightest;
+    }
+
+    /**
+     * === FIXED BG IMAGE ===
+     */
+
+    .c-media--fixed {
+        position: relative;
+        height: 60vh;
+        min-height: 20rem;
+        overflow: hidden;
+
+        .c-media {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 140%;
+        }
+
+        .c-media__image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .c-caption {
+            @include padding();
+        }
+    }
+}

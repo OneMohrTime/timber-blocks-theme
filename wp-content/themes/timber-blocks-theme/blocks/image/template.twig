@@ -1,0 +1,51 @@
+{# -- Component Variables -- #}
+
+{% set section = {
+    hasParallax: parallax is true and fullBleed is true
+} %}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-image{{ fullBleed ? ' is-full-width' : '' }}">
+    {% switch section.hasParallax %}
+
+        {# Parallaxed Image #}
+        {% case true %}
+            <figure class="c-media--fixed" data-module-parallax>
+                {% include '_elements/picture.twig' with {
+                    params: {
+                        src: image.src,
+                        srcset: image.srcset,
+                        sizes: image.sizes,
+                        width: image.width,
+                        height: image.height,
+                        alt: image.alt,
+                        webp: image.webp,
+                        ratio: aspectRatio != 'none' ? aspectRatio : null
+                    }
+                } only %}
+                <figcaption class="c-caption">
+                    {{ image.caption }}
+                </figcaption>
+            </figure>
+
+        {# Standard Image #}
+        {% case false %}
+            {% include '_elements/picture.twig' with {
+                params: {
+                    src: image.src,
+                    srcset: image.srcset,
+                    sizes: image.sizes,
+                    width: image.width,
+                    height: image.height,
+                    alt: image.alt,
+                    webp: image.webp,
+                    ratio: aspectRatio != 'none' ? aspectRatio : null
+                }
+            } only %}
+            <div class="c-caption">
+                {{ image.caption }}
+            </div>
+
+    {% endswitch %}
+</section>
