@@ -10,7 +10,7 @@ import { module as es6Module } from 'modujs';
 import Swiper from 'swiper';
 import {
   A11y,
-  Autoplay,
+  // Autoplay,
   // Controller,
   // EffectCards,
   // EffectCoverflow,
@@ -37,7 +37,7 @@ import {
 // Swiper styles
 import 'swiper/css';
 import 'swiper/css/a11y';
-import 'swiper/css/autoplay';
+// import 'swiper/css/autoplay';
 // import 'swiper/css/controller';
 // import 'swiper/css/effect-cards';
 // import 'swiper/css/effect-coverflow';
@@ -81,7 +81,7 @@ export default class extends es6Module {
 
     this.params = {
       // configure Swiper to use modules
-      modules: [A11y, Autoplay, Keyboard, Navigation, Pagination],
+      modules: [A11y, Keyboard, Navigation, Pagination],
 
       // params
       a11y: {
@@ -92,7 +92,7 @@ export default class extends es6Module {
       //   delay: 7500,
       //   disableOnInteraction: false,
       //   pauseOnMouseEnter: true,
-      //   // stopOnLastSlide: true,
+      //   stopOnLastSlide: true,
       // },
       // centeredSlides: true,
       // controller: {},
@@ -136,9 +136,9 @@ export default class extends es6Module {
         onlyInViewport: true,
         pageUpDown: true
       },
-      // lazy: true,
-      // lazyPreloadPrevNext: 1,
-      loop: true,
+      lazy: true,
+      lazyPreloadPrevNext: 1,
+      // loop: true,
       // mousewheel: {},
       navigation: {
         nextEl: '.c-button.is-next',
@@ -160,8 +160,8 @@ export default class extends es6Module {
         // type: 'progressbar' | 'bullets' | 'fraction' | 'custom',
       },
       // parallax: 4,
-      preventClicks: false,
-      // rewind: true,
+      // preventClicks: false,
+      rewind: true,
       // scrollbar: {
       //   dragSize: 36,
       //   draggable: true,
@@ -169,7 +169,7 @@ export default class extends es6Module {
       //   hide: false,
       //   snapOnRelease: true,
       // },
-      simulateTouch: false,
+      // simulateTouch: false,
       slidesPerView: 1,
       spaceBetween: 0,
       speed: 350,

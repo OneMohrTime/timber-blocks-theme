@@ -1,0 +1,49 @@
+{# -- Component Variables -- #}
+
+{# {% set section = {} %} #}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-slideshow" id="section-{{ ID }}" aria-label="Slideshow">
+    <div class="swiper" data-module-swiper-gallery>
+
+        <ul class="swiper-wrapper">
+
+            {% for slide in slides %}
+                <li class="swiper-slide">
+
+                    {% include '_elements/picture.twig' with {
+                        params: {
+                            src: slide.image.src,
+                            srcset: slide.image.srcset,
+                            sizes: slide.image.sizes,
+                            width: slide.image.width,
+                            height: slide.image.height,
+                            alt: slide.image.alt,
+                            webp: slide.image.webp
+                        }
+                    } only %}
+                    {% if slide.image.caption %}
+                        <div class="c-caption">
+                            {{ slide.image.caption }}
+                        </div>
+                    {% endif %}
+
+                </li>
+            {% endfor %}
+
+        </ul>
+
+        <div class="swiper-pagination"></div>
+
+        <button class="c-button is-prev">
+            <span class="u-screen-reader-text">Previous</span>
+            {{ source('_elements/svg/arrow-left.svg') }}
+        </button>
+        <button class="c-button is-next">
+            <span class="u-screen-reader-text">Next</span>
+            {{ source('_elements/svg/arrow-right.svg') }}
+        </button>
+
+    </div>
+</section>

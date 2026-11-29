@@ -1,0 +1,39 @@
+/* ==========================================================================
+    Slideshow
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+@use "sass:color";
+
+.o-section.is-slideshow {
+
+    .swiper,
+    .swiper-wrapper,
+    .swiper-slide {
+        max-width: 100%;
+        height: 400px;
+        box-sizing: border-box;
+        z-index: 1;
+    }
+
+    .swiper-slide {
+        @include padding();
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .c-button.is-prev,
+    .c-button.is-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1;
+    }
+    .c-button.is-prev {
+        left: 0;
+    }
+    .c-button.is-next {
+        right: 0;
+    }
+}

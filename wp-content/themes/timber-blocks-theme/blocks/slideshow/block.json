@@ -1,0 +1,23 @@
+{
+  "name": "onemohrtime/slideshow",
+  "title": "Slideshow",
+  "description": "A slideshow of media.",
+  "category": "media",
+  "icon": "format-gallery",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/slideshow-style.css",
+  "textdomain": "onemohrtime"
+}
