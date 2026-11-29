@@ -6,7 +6,6 @@
 // Import dependencies
 // =============================================================================
 import { module as es6Module } from 'modujs';
-import modularLoad from 'modularload';
 
 // Set default function and extend it ontop of our imported 'module'
 // =============================================================================
