@@ -65,6 +65,7 @@ class StarterSite extends Site {
             'onemohrtime/image',
             'onemohrtime/video',
             'onemohrtime/slideshow',
+            'onemohrtime/grid-gallery',
             // 'core/heading',
             // 'core/paragraph',
             // 'core/button',
@@ -98,6 +99,7 @@ class StarterSite extends Site {
             get_template_directory() . '/blocks/image',
             get_template_directory() . '/blocks/video',
             get_template_directory() . '/blocks/slideshow',
+            get_template_directory() . '/blocks/grid-gallery',
         ];
 
         foreach ( $block_dirs as $dir ) {

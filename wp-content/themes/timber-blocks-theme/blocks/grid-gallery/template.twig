@@ -1,0 +1,27 @@
+<section class="o-section is-gallery is-gallery-grid" id="section-{{ ID }}" aria-label="Image gallery grid">
+    <div class="c-gallery c-gallery--grid">
+        <ul class="c-gallery__grid" style="--gallery-columns: {{ columns }};">
+            {% for image in gallery %}
+                <li class="c-gallery__item">
+                    <figure>
+                        {% include '_elements/picture.twig' with {
+                            params: {
+                                src: image.src,
+                                srcset: image.srcset,
+                                sizes: image.sizes,
+                                width: image.width,
+                                height: image.height,
+                                alt: image.alt,
+                                webp: image.webp,
+                                ratio: aspectRatio != 'none' ? aspectRatio : null
+                            }
+                        } only %}
+                        {% if image.caption %}
+                            <figcaption class="c-caption">{{ image.caption }}</figcaption>
+                        {% endif %}
+                    </figure>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>

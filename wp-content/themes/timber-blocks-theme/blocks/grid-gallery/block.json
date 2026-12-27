@@ -1,0 +1,23 @@
+{
+  "name": "onemohrtime/grid-gallery",
+  "title": "Grid Gallery",
+  "description": "A grid of gallery images.",
+  "category": "media",
+  "icon": "format-gallery",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/grid-gallery-style.css",
+  "textdomain": "onemohrtime"
+}

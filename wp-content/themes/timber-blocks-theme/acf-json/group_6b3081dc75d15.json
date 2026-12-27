@@ -1,0 +1,117 @@
+{
+    "key": "group_6b3081dc75d15",
+    "title": "Block: Grid Gallery",
+    "fields": [
+        {
+            "key": "field_6b3081dd86dbd",
+            "label": "Gallery",
+            "name": "gallery",
+            "aria-label": "",
+            "type": "gallery",
+            "instructions": "Only upload JPG, PNG, WebP, or small GIF files",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "schema_property": "Place.photos",
+            "schema_output_format": "",
+            "min": 2,
+            "max": "",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": 5,
+            "mime_types": "jpg, jpeg, png, gif, webp, avif, svg",
+            "insert": "prepend",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_6b3088c34ee43",
+            "label": "Columns",
+            "name": "columns",
+            "aria-label": "",
+            "type": "range",
+            "instructions": "The number of columns on large screens (this will automatically collapse to 2 on mobile)",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 4,
+            "schema_property": "",
+            "min": 2,
+            "max": 6,
+            "allow_in_bindings": 1,
+            "step": 1,
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_6b3095ed4ee44",
+            "label": "Aspect Ratio",
+            "name": "aspect_ratio",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Select the aspect ratio for the image thumbnails in the gallery. They will retain their original size when opened in a lightbox.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "none": "Original",
+                "1:1": "Square (1:1)",
+                "3:4": "Portrait (3:4)",
+                "4:3": "Landscape (4:3)",
+                "16:9": "Widescreen (16:9)",
+                "3:2": "35mm (3:2)",
+                "2:1": "Univisium (2:1)",
+                "32:9": "Super ultrawide (32:9)"
+            },
+            "default_value": "1:1",
+            "return_format": "value",
+            "multiple": 0,
+            "schema_property": "",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "onemohrtime\/grid-gallery"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1798346949
+}

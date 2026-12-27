@@ -3,7 +3,7 @@
   "title": "Slideshow",
   "description": "A slideshow of media.",
   "category": "media",
-  "icon": "format-gallery",
+  "icon": "slides",
   "supports": {
     "align": false,
     "anchor": true,
