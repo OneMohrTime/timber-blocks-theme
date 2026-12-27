@@ -1,0 +1,40 @@
+{# -- Component Variables -- #}
+
+{% set section = {
+    layout: layout|default('default'),
+    isMultiple: openMultiple ?? true,
+    isSticky: stickyText ?? false,
+    nameID: random()
+} %}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-accordion is-{{ section.layout }}" id="{{ block.id }}">
+
+    {% if headline or text %}
+        <div class="c-accordion__intro{% if section.layout == 'flex' and section.isSticky %} is-sticky{% endif %}">
+            {% if headline %}
+                <h2 class="u-subheadline">{{ headline }}</h2>
+            {% endif %}
+            {% if text %}
+                <div class="u-wysiwyg">
+                    {{ text }}
+                </div>
+            {% endif %}
+        </div>
+    {% endif %}
+
+    <div class="c-accordion">
+        {% for item in accordion %}
+            <details class="c-accordion__item"{% if section.isMultiple == false %} name="{{ section.nameID }}"{% endif %}>
+                <summary class="c-accordion__summary">{{ item.summary }}</summary>
+                <div class="c-accordion__details">
+                    <div class="u-wysiwyg">
+                        {{ item.details }}
+                    </div>
+                </div>
+            </details>
+        {% endfor %}
+    </div>
+
+</section>

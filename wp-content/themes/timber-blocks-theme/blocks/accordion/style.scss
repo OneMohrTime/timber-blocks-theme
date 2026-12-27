@@ -1,0 +1,122 @@
+/* ==========================================================================
+    Accordion
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+
+.o-section.is-accordion {
+    @include padding();
+
+    // screen at or above 900px
+    @include media(">=medium") {
+        &.is-flex {
+            display: flex;
+            align-items: flex-start;
+            gap: $gutter-sm;
+
+            .c-accordion__intro,
+            .c-accordion {
+                flex: 0 1 50%;
+            }
+
+            .c-accordion__intro {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    // screen at or above 1200px
+    @include media(">=large") {
+        &.is-flex {
+            .c-accordion__intro {
+                flex-basis: 40%;
+            }
+            .c-accordion {
+                flex-basis: 60%;
+            }
+        }
+    }
+}
+
+.c-accordion {
+    position: relative;
+
+    .is-default & {
+        max-width: $copy-width;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.c-accordion__intro {
+    margin-bottom: $base-spacing;
+
+    &.is-sticky {
+        position: sticky;
+        top: 1em;
+    }
+
+    .u-subheadline {
+        margin-bottom: $small-spacing;
+    }
+}
+
+.c-accordion__item {
+    border-bottom: $border-width solid $gray--lightest;
+
+    &:first-child {
+        border-top: $border-width solid $gray--lightest;
+    }
+}
+
+.c-accordion__summary {
+    position: relative;
+    // padding: $gutter-sm 2.5rem $gutter-sm 0;
+    padding-top: $gutter-xs;
+    padding-bottom: $gutter-xs;
+    list-style: none;
+    font-weight: $font-bold;
+    cursor: pointer;
+
+    &::marker {
+        display: none;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        right: 1em;
+        width: 0.5rem;
+        height: 0.5rem;
+        border-right: 2px solid currentColor;
+        border-bottom: 2px solid currentColor;
+        transform: translateY(-50%) rotate(45deg);
+        transition: transform $speed $bezier-slide;
+    }
+
+    &:focus-visible {
+        outline: $focus-outline;
+        outline-offset: $focus-offset;
+    }
+
+    .c-accordion__item[open] &::after {
+        transform: translateY(-50%) rotate(225deg);
+    }
+
+    // screen at or above 1200px
+    @include media(">=large") {
+        padding-top: $gutter-sm;
+        padding-bottom: $gutter-sm;
+    }
+}
+
+.c-accordion__details {
+    padding-right: 1em;
+    padding-bottom: $gutter-xs;
+
+    // screen at or above 1200px
+    @include media(">=large") {
+        padding-bottom: $gutter-sm;
+    }
+}

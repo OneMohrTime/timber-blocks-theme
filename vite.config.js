@@ -19,6 +19,7 @@ export default defineConfig({
         'slideshow-style': 'wp-content/themes/timber-blocks-theme/blocks/slideshow/style.scss',
         'grid-gallery-style': 'wp-content/themes/timber-blocks-theme/blocks/grid-gallery/style.scss',
         'google-map-style': 'wp-content/themes/timber-blocks-theme/blocks/google-map/style.scss',
+        'accordion-style': 'wp-content/themes/timber-blocks-theme/blocks/accordion/style.scss',
       },
       output: {
         entryFileNames: 'js/[name].js',

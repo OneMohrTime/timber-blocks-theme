@@ -4,6 +4,30 @@
   "description": "Expandable content panels.",
   "category": "text",
   "icon": "list-view",
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "layout": "flex",
+        "headline": "Optional Headline & Text",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit sed diam nonummy nibh.",
+        "accordion": [
+          {
+            "summary": "What is the first question?",
+            "details": "This is the answer to the first question."
+          },
+          {
+            "summary": "What is the second question?",
+            "details": "This is the answer to the second question."
+          },
+          {
+            "summary": "What is the third question?",
+            "details": "This is the answer to the third question."
+          }
+        ]
+      }
+    }
+  },
   "supports": {
     "align": false,
     "anchor": true,
@@ -15,7 +39,9 @@
   },
   "attributes": {},
   "acf": {
-    "mode": "preview"
+    "mode": "preview",
+    "renderTemplate": "render.php"
   },
+  "style": "file:../../assets/css/accordion-style.css",
   "textdomain": "onemohrtime"
 }
