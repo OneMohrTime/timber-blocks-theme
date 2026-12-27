@@ -42,10 +42,8 @@
     {{ function('wp_body_open') }}
     <!-- End `wp_body_open` Function -->
 
-    <!-- Loader Element -->
-    <div id="loader" class="c-loader is-active">
-        <div class="c-loader__spinner"></div>
-    </div>
+    {# WP Admin CSS Variables #}
+    {% include '_base/css-variables.twig' %}
 
     <div id="page" class="o-site">
 

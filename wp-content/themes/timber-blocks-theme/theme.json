@@ -7,10 +7,10 @@
       "palette": [
         { "slug": "black", "color": "#111111", "name": "Black" },
         { "slug": "white", "color": "#ffffff", "name": "White" },
-        { "slug": "gray-100", "color": "#f3f4f6", "name": "Gray 100" },
-        { "slug": "gray-500", "color": "#6b7280", "name": "Gray 500" },
         { "slug": "brand-primary", "color": "#1d4ed8", "name": "Primary" },
-        { "slug": "brand-accent", "color": "#0f172a", "name": "Accent" }
+        { "slug": "brand-accent", "color": "#0f172a", "name": "Accent" },
+        { "slug": "gray-100", "color": "#f3f4f6", "name": "Gray 100" },
+        { "slug": "gray-500", "color": "#6b7280", "name": "Gray 500" }
       ]
     },
     "spacing": {

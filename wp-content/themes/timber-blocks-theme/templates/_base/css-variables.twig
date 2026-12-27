@@ -1,0 +1,15 @@
+<style>
+    {% apply spaceless %}
+    :root {
+
+        {% if globals.color_primary %}--color-primary: {{ globals.color_primary }};{% endif %}
+
+        {% if globals.color_secondary %}--color-secondary: {{ globals.color_secondary }};{% endif %}
+
+        {% if globals.color_black %}--color-black: {{ globals.color_black }};{% endif %}
+
+        {% if globals.color_white %}--color-white: {{ globals.color_white }};{% endif %}
+
+    }
+    {% endapply %}
+</style>

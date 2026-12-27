@@ -9,7 +9,6 @@
 export { default as Example } from './modules/Example';
 // export { default as Fancybox } from './modules/Fancybox';
 // export { default as KeyboardMenu } from './modules/KeyboardMenu';
-// export { default as Load } from './modules/Load';
 // export { default as Marquee } from './modules/Marquee';
 // export { default as Masonry } from './modules/Masonry';
 // export { default as Navigation } from './modules/Navigation';
