@@ -38,6 +38,7 @@
                 "id": ""
             },
             "default_value": "Text Block",
+            "schema_property": "",
             "maxlength": "",
             "allow_in_bindings": 1,
             "placeholder": "",
@@ -52,17 +53,25 @@
             "type": "range",
             "instructions": "Select H1-H6 font-sizes. The tag will stay semantic, but the appearance will shrink or grow.",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_6b0752859860d",
+                        "operator": "!=empty"
+                    }
+                ]
+            ],
             "wrapper": {
                 "width": "",
                 "class": "",
                 "id": ""
             },
             "default_value": 2,
+            "schema_property": "",
             "min": 1,
             "max": 6,
             "allow_in_bindings": 1,
-            "step": "",
+            "step": 1,
             "prepend": "",
             "append": ""
         },
@@ -197,5 +206,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1795747593
+    "modified": 1795973467
 }
