@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/team",
+  "title": "Team",
+  "description": "A team member grid.",
+  "category": "design",
+  "icon": "groups",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

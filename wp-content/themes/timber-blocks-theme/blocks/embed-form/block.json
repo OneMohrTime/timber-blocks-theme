@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/embed-form",
+  "title": "Embed Form",
+  "description": "An embedded WPForms form.",
+  "category": "embed",
+  "icon": "forms",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

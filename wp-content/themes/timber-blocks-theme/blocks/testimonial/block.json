@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/testimonial",
+  "title": "Testimonial",
+  "description": "A customer testimonial.",
+  "category": "text",
+  "icon": "format-quote",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

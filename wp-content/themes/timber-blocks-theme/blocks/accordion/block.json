@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/accordion",
+  "title": "Accordion",
+  "description": "Expandable content panels.",
+  "category": "text",
+  "icon": "list-view",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

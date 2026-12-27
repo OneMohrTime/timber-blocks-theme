@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/stats",
+  "title": "Stats",
+  "description": "A collection of key statistics.",
+  "category": "design",
+  "icon": "chart-bar",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

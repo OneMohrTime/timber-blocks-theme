@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/call-to-action",
+  "title": "Call to Action",
+  "description": "A section that highlights an action for visitors.",
+  "category": "design",
+  "icon": "megaphone",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}

@@ -3,7 +3,7 @@
   "title": "Masonry Gallery",
   "description": "A scattered grid of gallery images.",
   "category": "media",
-  "icon": "tag-cloud",
+  "icon": "schedule",
   "supports": {
     "align": false,
     "anchor": true,

@@ -1,0 +1,21 @@
+{
+  "name": "onemohrtime/table",
+  "title": "Table",
+  "description": "A content table.",
+  "category": "text",
+  "icon": "editor-table",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview"
+  },
+  "textdomain": "onemohrtime"
+}
