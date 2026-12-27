@@ -1,0 +1,81 @@
+/* ==========================================================================
+    Split Content
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+@use "sass:color";
+
+.o-section.is-split-content {
+    @include padding();
+
+    // screen at or above 900px
+    @include media(">=medium") {
+
+        &.is-equal {
+            .c-split-content__column {
+                flex: 0 1 50%;
+            }
+        }
+        &.is-large-left {
+            .c-split-content__column:first-child {
+                flex: 0 1 60%;
+            }
+            .c-split-content__column:last-child {
+                flex: 0 1 40%;
+            }
+        }
+        &.is-large-right {
+            .c-split-content__column:first-child {
+                flex: 0 1 40%;
+            }
+            .c-split-content__column:last-child {
+                flex: 0 1 60%;
+            }
+        }
+
+        &.is-top-aligned {
+            .c-split-content {
+                align-items: flex-start;
+            }
+        }
+        &.is-middle-aligned {
+            .c-split-content {
+                align-items: center;
+            }
+        }
+        &.is-bottom-aligned {
+            .c-split-content {
+                align-items: flex-end;
+            }
+        }
+    }
+}
+
+/**
+ * === COMPONENT ===
+ */
+
+.c-split-content {
+
+    // screen at or above 900px
+    @include media(">=medium") {
+        display: flex;
+        gap: $gutter-sm;
+    }
+
+    // screen at or above 1200px
+    @include media(">=large") {
+        gap: $gutter;
+    }
+}
+
+.c-split-content__column {
+
+    // screen at or above 900px
+    @include media(">=medium") {
+        &.is-sticky {
+            position: sticky;
+            top: 1em;
+        }
+    }
+}

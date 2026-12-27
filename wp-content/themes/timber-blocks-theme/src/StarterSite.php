@@ -60,6 +60,7 @@ class StarterSite extends Site {
         return [
             'onemohrtime/hero-banner',
             'onemohrtime/hero-slideshow',
+            'onemohrtime/split-content',
             'onemohrtime/text',
             'onemohrtime/image',
             'onemohrtime/video',
@@ -92,6 +93,7 @@ class StarterSite extends Site {
         $block_dirs = [
             get_template_directory() . '/blocks/hero-banner',
             get_template_directory() . '/blocks/hero-slideshow',
+            get_template_directory() . '/blocks/split-content',
             get_template_directory() . '/blocks/text',
             get_template_directory() . '/blocks/image',
             get_template_directory() . '/blocks/video',

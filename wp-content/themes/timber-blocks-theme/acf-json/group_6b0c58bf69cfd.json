@@ -1,0 +1,838 @@
+{
+    "key": "group_6b0c58bf69cfd",
+    "title": "Block: Split Content",
+    "fields": [
+        {
+            "key": "field_6b0c5a09ac38c",
+            "label": "Column Sizing",
+            "name": "column_sizing",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "large-left": "60\/40",
+                "equal": "50\/50",
+                "large-right": "40\/60"
+            },
+            "default_value": "equal",
+            "return_format": "value",
+            "schema_property": "",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "layout": "horizontal"
+        },
+        {
+            "key": "field_6b30675c1cf68",
+            "label": "Vertical Alignment",
+            "name": "vertical_alignment",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "top": "Top Aligned",
+                "middle": "Middle Aligned",
+                "bottom": "Bottom Aligned"
+            },
+            "default_value": "middle",
+            "return_format": "value",
+            "multiple": 0,
+            "schema_property": "",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6b3067f41cf69",
+            "label": "Sticky Scrolling",
+            "name": "sticky_scroll",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "false": "Neither Column",
+                "left": "Left Column",
+                "right": "Right Column"
+            },
+            "default_value": "none",
+            "return_format": "value",
+            "multiple": 0,
+            "schema_property": "",
+            "allow_null": 0,
+            "allow_in_bindings": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_6b0c58c0ac38a",
+            "label": "Left Column",
+            "name": "left_column",
+            "aria-label": "",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_6b0c59251dfbb": {
+                    "key": "layout_6b0c59251dfbb",
+                    "name": "block_text",
+                    "label": "Text",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c5f579265a",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "Optional",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c5f979265b",
+                            "label": "Headline",
+                            "name": "headline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Text Block",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c600e9265c",
+                            "label": "Headline Size",
+                            "name": "headline_size",
+                            "aria-label": "",
+                            "type": "range",
+                            "instructions": "Select H1-H6 font-sizes. The tag will stay semantic, but the appearance will shrink or grow.",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_6b0c5f979265b",
+                                        "operator": "!=empty"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": 2,
+                            "schema_property": "",
+                            "min": 1,
+                            "max": 6,
+                            "allow_in_bindings": 1,
+                            "step": 1,
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c60369265d",
+                            "label": "Subheadline",
+                            "name": "subheadline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "Optional",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c60769265e",
+                            "label": "Text",
+                            "name": "text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "allow_in_bindings": 1,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_6b0c60979265f",
+                            "label": "Buttons",
+                            "name": "buttons",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "schema_property": "",
+                            "min": 0,
+                            "max": 3,
+                            "collapsed": "field_6b0c60b992660",
+                            "button_label": "Add Button",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_6b0c60b992660",
+                                    "label": "Button",
+                                    "name": "button",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "schema_property": "",
+                                    "allow_in_bindings": 1,
+                                    "parent_repeater": "field_6b0c60979265f"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_6b0c60dc92661",
+                            "label": "Text Alignment",
+                            "name": "text_alignment",
+                            "aria-label": "",
+                            "type": "button_group",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "text-left": "<span class=\"dashicons dashicons-editor-alignleft\"><\/span>",
+                                "text-center": "<span class=\"dashicons dashicons-editor-aligncenter\"><\/span>",
+                                "text-right": "<span class=\"dashicons dashicons-editor-alignright\"><\/span>"
+                            },
+                            "default_value": "text-left",
+                            "return_format": "value",
+                            "schema_property": "",
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "layout": "horizontal"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c614e9eedf": {
+                    "key": "layout_6b0c614e9eedf",
+                    "name": "block_image",
+                    "label": "Image",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c61719eef1",
+                            "label": "Image",
+                            "name": "image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "schema_property": "Thing.image",
+                            "schema_output_format": "ImageObject",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "jpg, jpeg, png, gif, webp, avif, svg",
+                            "allow_in_bindings": 1,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6b0c619d9eef2",
+                            "label": "Aspect Ratio",
+                            "name": "aspect_ratio",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "none": "Original",
+                                "1:1": "Square (1:1)",
+                                "3:4": "Portrait (3:4)",
+                                "4:3": "Landscape (4:3)",
+                                "16:9": "Widescreen (16:9)",
+                                "3:2": "35mm (3:2)",
+                                "2:1": "Univisium (2:1)",
+                                "32:9": "Super ultrawide (32:9)"
+                            },
+                            "default_value": "4:3",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "schema_property": "",
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c621a9eef3": {
+                    "key": "layout_6b0c621a9eef3",
+                    "name": "block_slideshow",
+                    "label": "Slideshow",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c62229eef9",
+                            "label": "Slides",
+                            "name": "slides",
+                            "aria-label": "",
+                            "type": "gallery",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "schema_property": "Place.photos",
+                            "schema_output_format": "",
+                            "min": 3,
+                            "max": "",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "jpg, jpeg, png, gif, webp, avif, svg",
+                            "insert": "append",
+                            "preview_size": "medium"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c62924a805": {
+                    "key": "layout_6b0c62924a805",
+                    "name": "block_video",
+                    "label": "Video",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c62b24a809",
+                            "label": "Video Link",
+                            "name": "video_link",
+                            "aria-label": "",
+                            "type": "oembed",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "width": "",
+                            "height": "",
+                            "schema_property": "CreativeWork.video",
+                            "schema_output_format": "",
+                            "allow_in_bindings": 1
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "min": 1,
+            "max": 1,
+            "button_label": "Add Block"
+        },
+        {
+            "key": "field_6b0c631ab6a7a",
+            "label": "Right Column",
+            "name": "right_column",
+            "aria-label": "",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_6b0c59251dfbb": {
+                    "key": "layout_6b0c59251dfbb",
+                    "name": "block_text",
+                    "label": "Text",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c631ab6a93",
+                            "label": "Eyebrow",
+                            "name": "eyebrow",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "Optional",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c631ab6a94",
+                            "label": "Headline",
+                            "name": "headline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Text Block",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c631ab6a95",
+                            "label": "Headline Size",
+                            "name": "headline_size",
+                            "aria-label": "",
+                            "type": "range",
+                            "instructions": "Select H1-H6 font-sizes. The tag will stay semantic, but the appearance will shrink or grow.",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_6b0c631ab6a94",
+                                        "operator": "!=empty"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": 2,
+                            "schema_property": "",
+                            "min": 1,
+                            "max": 6,
+                            "allow_in_bindings": 1,
+                            "step": 1,
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c631ab6a96",
+                            "label": "Subheadline",
+                            "name": "subheadline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 1,
+                            "placeholder": "Optional",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_6b0c631ab6a97",
+                            "label": "Text",
+                            "name": "text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "schema_property": "",
+                            "allow_in_bindings": 1,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_6b0c631ab6a98",
+                            "label": "Buttons",
+                            "name": "buttons",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "schema_property": "",
+                            "min": 0,
+                            "max": 3,
+                            "collapsed": "field_6b0c60b992660",
+                            "button_label": "Add Button",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_6b0c631ab6a99",
+                                    "label": "Button",
+                                    "name": "button",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "schema_property": "",
+                                    "allow_in_bindings": 1,
+                                    "parent_repeater": "field_6b0c631ab6a98"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_6b0c631ab6a9a",
+                            "label": "Text Alignment",
+                            "name": "text_alignment",
+                            "aria-label": "",
+                            "type": "button_group",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "text-left": "<span class=\"dashicons dashicons-editor-alignleft\"><\/span>",
+                                "text-center": "<span class=\"dashicons dashicons-editor-aligncenter\"><\/span>",
+                                "text-right": "<span class=\"dashicons dashicons-editor-alignright\"><\/span>"
+                            },
+                            "default_value": "text-left",
+                            "return_format": "value",
+                            "schema_property": "",
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "layout": "horizontal"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c614e9eedf": {
+                    "key": "layout_6b0c614e9eedf",
+                    "name": "block_image",
+                    "label": "Image",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c631ab6a9b",
+                            "label": "Image",
+                            "name": "image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "schema_property": "Thing.image",
+                            "schema_output_format": "ImageObject",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "jpg, jpeg, png, gif, webp, avif, svg",
+                            "allow_in_bindings": 1,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6b0c631ab6a9c",
+                            "label": "Aspect Ratio",
+                            "name": "aspect_ratio",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "none": "Original",
+                                "1:1": "Square (1:1)",
+                                "3:4": "Portrait (3:4)",
+                                "4:3": "Landscape (4:3)",
+                                "16:9": "Widescreen (16:9)",
+                                "3:2": "35mm (3:2)",
+                                "2:1": "Univisium (2:1)",
+                                "32:9": "Super ultrawide (32:9)"
+                            },
+                            "default_value": "4:3",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "schema_property": "",
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c621a9eef3": {
+                    "key": "layout_6b0c621a9eef3",
+                    "name": "block_slideshow",
+                    "label": "Slideshow",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c631ab6a9d",
+                            "label": "Slides",
+                            "name": "slides",
+                            "aria-label": "",
+                            "type": "gallery",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "schema_property": "Place.photos",
+                            "schema_output_format": "",
+                            "min": 3,
+                            "max": "",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "jpg, jpeg, png, gif, webp, avif, svg",
+                            "insert": "append",
+                            "preview_size": "medium"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_6b0c62924a805": {
+                    "key": "layout_6b0c62924a805",
+                    "name": "block_video",
+                    "label": "Video",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b0c631ab6a9e",
+                            "label": "Video Link",
+                            "name": "video_link",
+                            "aria-label": "",
+                            "type": "oembed",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "width": "",
+                            "height": "",
+                            "schema_property": "CreativeWork.video",
+                            "schema_output_format": "",
+                            "allow_in_bindings": 1
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "min": 1,
+            "max": 1,
+            "button_label": "Add Block"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "onemohrtime\/split-content"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1798336232
+}

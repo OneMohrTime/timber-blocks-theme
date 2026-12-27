@@ -12,6 +12,7 @@ export default defineConfig({
         'hero-banner-style': 'wp-content/themes/timber-blocks-theme/blocks/hero-banner/style.scss',
         // 'hero-slideshow-script': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/index.js',
         'hero-slideshow-style': 'wp-content/themes/timber-blocks-theme/blocks/hero-slideshow/style.scss',
+        'split-content-style': 'wp-content/themes/timber-blocks-theme/blocks/split-content/style.scss',
         'text-block-style': 'wp-content/themes/timber-blocks-theme/blocks/text/style.scss',
         'image-block-style': 'wp-content/themes/timber-blocks-theme/blocks/image/style.scss',
         'video-block-style': 'wp-content/themes/timber-blocks-theme/blocks/video/style.scss',

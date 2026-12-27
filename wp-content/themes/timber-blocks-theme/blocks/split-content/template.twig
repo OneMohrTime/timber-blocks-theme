@@ -1,0 +1,125 @@
+{# -- Component Variables -- #}
+
+{% set section = {
+    columnSizing: columnSizing|default('equal'),
+    verticalAlign: verticalAlign|default('middle'),
+    stickyScroll: stickyScroll|default(false)
+} %}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-split-content is-{{ section.columnSizing }} is-{{ section.verticalAlign }}-aligned" id="section-{{ ID }}">
+
+    <div class="c-split-content">
+        {% for column in [leftColumn, rightColumn] %}
+            {% if column %}
+
+                <div class="c-split-content__column{% if (section.stickyScroll == 'left' and loop.first) or (section.stickyScroll == 'right' and loop.last) %} is-sticky{% endif %}">
+                    {% switch column.acf_fc_layout %}
+
+                        {% case 'block_text' %}
+                            <div class="c-split-content__column--text u-{{ column.text_alignment|default('text-left') }}">
+                                {% if column.eyebrow %}
+                                    <strong class="u-eyebrow">{{ column.eyebrow }}</strong>
+                                {% endif %}
+                                {% if column.headline %}
+                                    <h2 id="{{ column.headline|sanitize|slice(0, 24) }}" class="is-h{{ column.headline_size|default(2) }}">{{ column.headline }}</h2>
+                                {% endif %}
+                                {% if column.subheadline %}
+                                    <h3 class="u-lead">{{ column.subheadline }}</h3>
+                                {% endif %}
+                                {% if column.text %}
+                                    <div class="u-wysiwyg">
+                                        {{ column.text }}
+                                    </div>
+                                {% endif %}
+                                {% if column.buttons %}
+                                    <div class="c-button-row">
+                                        {% for item in column.buttons %}
+                                            {% include '_elements/button.twig' with {
+                                                params: {
+                                                    url: item.button.url,
+                                                    text: item.button.title,
+                                                    target: item.button.target
+                                                }
+                                            } only %}
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+
+                        {% case 'block_image' %}
+                            {% if column.image %}
+                                <figure class="c-split-content__column--image">
+                                    {% include '_elements/picture.twig' with {
+                                        params: {
+                                            src: column.image.src,
+                                            srcset: column.image.srcset,
+                                            sizes: column.image.sizes,
+                                            width: column.image.width,
+                                            height: column.image.height,
+                                            alt: column.image.alt,
+                                            webp: column.image.webp,
+                                            ratio: column.aspect_ratio != 'none' ? column.aspect_ratio : null
+                                        }
+                                    } only %}
+                                    {% if column.image.caption %}
+                                        <figcaption class="c-caption">{{ column.image.caption }}</figcaption>
+                                    {% endif %}
+                                </figure>
+                            {% endif %}
+
+                        {% case 'block_slideshow' %}
+                            {% if column.slides %}
+                                <figure class="c-split-content__column--slideshow" aria-label="Slideshow">
+                                    <div class="swiper" data-module-swiper-gallery>
+                                        <ul class="swiper-wrapper">
+                                            {% for slide in column.slides %}
+                                                {% if slide.image %}
+                                                    <li class="swiper-slide">
+                                                        {% include '_elements/picture.twig' with {
+                                                            params: {
+                                                                src: slide.image.src,
+                                                                srcset: slide.image.srcset,
+                                                                sizes: slide.image.sizes,
+                                                                width: slide.image.width,
+                                                                height: slide.image.height,
+                                                                alt: slide.image.alt,
+                                                                webp: slide.image.webp
+                                                            }
+                                                        } only %}
+                                                        {% if slide.image.caption %}
+                                                            <div class="c-caption">{{ slide.image.caption }}</div>
+                                                        {% endif %}
+                                                    </li>
+                                                {% endif %}
+                                            {% endfor %}
+                                        </ul>
+                                        <div class="swiper-pagination"></div>
+                                        <button class="c-button is-prev">
+                                            <span class="u-screen-reader-text">Previous</span>
+                                            {{ source('_elements/svg/arrow-left.svg') }}
+                                        </button>
+                                        <button class="c-button is-next">
+                                            <span class="u-screen-reader-text">Next</span>
+                                            {{ source('_elements/svg/arrow-right.svg') }}
+                                        </button>
+                                    </div>
+                                </figure>
+                            {% endif %}
+
+                        {% case 'block_video' %}
+                            {% if column.video_link %}
+                                <figure class="c-split-content__column--video">
+                                    {{ column.video_link|raw }}
+                                </figure>
+                            {% endif %}
+
+                    {% endswitch %}
+                </div>
+
+            {% endif %}
+        {% endfor %}
+    </div>
+
+</section>
