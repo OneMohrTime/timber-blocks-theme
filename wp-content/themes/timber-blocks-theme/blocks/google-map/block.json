@@ -1,0 +1,23 @@
+{
+  "name": "onemohrtime/google-map",
+  "title": "Google Map",
+  "description": "An interactive Google Map.",
+  "category": "embed",
+  "icon": "location-alt",
+  "supports": {
+    "align": false,
+    "anchor": true,
+    "autoRegister": true,
+    "className": false,
+    "customClassName": true,
+    "html": false,
+    "multiple": true
+  },
+  "attributes": {},
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "style": "file:../../assets/css/google-map-style.css",
+  "textdomain": "onemohrtime"
+}

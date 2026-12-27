@@ -1,0 +1,22 @@
+/* ==========================================================================
+    Image Block
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+@use "sass:color";
+
+.o-section.is-google-map {
+    @include padding();
+}
+
+.c-google-map {
+    width: 100%;
+    height: clamp(20rem, 40vw, 36rem);
+}
+
+.c-google-map__embed {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}

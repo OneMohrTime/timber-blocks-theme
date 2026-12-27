@@ -1,0 +1,20 @@
+{# -- Component Variables -- #}
+
+{# {% set section = {} %} #}
+
+{# -- Component Template -- #}
+
+{% if mapEmbedUrl %}
+    <section class="o-section is-google-map" id="section-{{ ID }}">
+        <div class="c-google-map">
+            <iframe
+                class="c-google-map__embed"
+                src="{{ mapEmbedUrl|e('html_attr') }}"
+                title="{{ (mapAddress ? 'Map of ' ~ mapAddress : 'Google Map')|e('html_attr') }}"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+{% endif %}

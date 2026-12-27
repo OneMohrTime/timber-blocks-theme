@@ -18,6 +18,7 @@ export default defineConfig({
         'video-block-style': 'wp-content/themes/timber-blocks-theme/blocks/video/style.scss',
         'slideshow-style': 'wp-content/themes/timber-blocks-theme/blocks/slideshow/style.scss',
         'grid-gallery-style': 'wp-content/themes/timber-blocks-theme/blocks/grid-gallery/style.scss',
+        'google-map-style': 'wp-content/themes/timber-blocks-theme/blocks/google-map/style.scss',
       },
       output: {
         entryFileNames: 'js/[name].js',
