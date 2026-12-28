@@ -1,0 +1,60 @@
+{# -- Component Variables -- #}
+
+{# {% set section = {} %} #}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-call-to-action" id="{{ block.id }}">
+    <div class="c-cta{{ image ? ' has-image' : '' }}">
+
+        {% if image %}
+            <figure class="c-cta__media">
+                {% include '_elements/picture.twig' with {
+                    params: {
+                        src: image.src,
+                        srcset: image.srcset,
+                        sizes: image.sizes,
+                        width: image.width,
+                        height: image.height,
+                        alt: image.alt,
+                        webp: image.webp
+                    },
+                    classes: 'c-cta__image'
+                } only %}
+            </figure>
+        {% endif %}
+
+        <div class="c-cta__content">
+            {% if eyebrow %}
+                <strong class="u-eyebrow">{{ eyebrow }}</strong>
+            {% endif %}
+
+            {% if headline %}
+                <h2 class="u-headline">{{ headline }}</h2>
+            {% endif %}
+
+            {% if text %}
+                <div class="u-wysiwyg">
+                    {{ text }}
+                </div>
+            {% endif %}
+        </div>
+
+        {% if buttons %}
+            <div class="c-cta__buttons">
+                <div class="c-button-row">
+                    {% for button in buttons %}
+                        {% include '_elements/button.twig' with {
+                            params: {
+                                url: button.button.url,
+                                text: button.button.title,
+                                target: button.button.target
+                            }
+                        } only %}
+                    {% endfor %}
+                </div>
+            </div>
+        {% endif %}
+
+    </div>
+</section>

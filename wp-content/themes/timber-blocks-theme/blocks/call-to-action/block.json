@@ -4,6 +4,22 @@
   "description": "A section that highlights an action for visitors.",
   "category": "design",
   "icon": "megaphone",
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "eyebrow": "Optional Eyebrow",
+        "headline": "CTA Headline",
+        "text": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit sed diam nonummy nibh.",
+        "buttons": [
+          {
+            "title": "Learn more",
+            "url": "#"
+          }
+        ]
+      }
+    }
+  },
   "supports": {
     "align": false,
     "anchor": true,
@@ -15,7 +31,9 @@
   },
   "attributes": {},
   "acf": {
-    "mode": "preview"
+    "mode": "preview",
+    "renderTemplate": "render.php"
   },
+  "style": "file:../../assets/css/call-to-action-style.css",
   "textdomain": "onemohrtime"
 }

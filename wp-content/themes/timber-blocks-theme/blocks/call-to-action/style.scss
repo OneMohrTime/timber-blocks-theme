@@ -1,0 +1,32 @@
+/* ==========================================================================
+    Call to Action Block
+========================================================================== */
+
+@use "../../src/styles/blocks" as *;
+
+.o-section.is-call-to-action {
+}
+
+.c-cta {
+    text-align: center;
+
+    // screen at or above 600px
+    @include media(">=small") {
+        display: flex;
+        align-items: center;
+        gap: $gutter-xs;
+        text-align: left;
+    }
+
+    // screen at or above 900px
+    @include media(">=medium") {
+        gap: $gutter-sm;
+    }
+}
+
+.c-cta__content {
+    max-width: $copy-width;
+}
+
+.c-cta__buttons {
+}
