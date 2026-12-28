@@ -5,7 +5,6 @@
 @use "../../src/styles/blocks" as *;
 
 .o-section.is-accordion {
-    @include padding();
 
     // screen at or above 900px
     @include media(">=medium") {
