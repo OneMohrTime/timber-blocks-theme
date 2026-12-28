@@ -6,7 +6,6 @@
 @use "sass:color";
 
 .o-section.is-content {
-    @include padding();
 
     .c-content {
         padding-left: 0;

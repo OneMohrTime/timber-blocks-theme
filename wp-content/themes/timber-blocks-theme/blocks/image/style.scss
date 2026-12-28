@@ -6,12 +6,6 @@
 @use "sass:color";
 
 .o-section.is-image {
-    @include padding();
-
-    &.is-full-width {
-        padding-left: 0;
-        padding-right: 0;
-    }
 
     /**
      * === CAPTION ===

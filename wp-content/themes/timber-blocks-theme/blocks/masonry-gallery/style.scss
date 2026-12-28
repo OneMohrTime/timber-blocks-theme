@@ -5,7 +5,6 @@
 @use "../../src/styles/blocks" as *;
 
 .o-section.is-gallery.is-gallery-grid {
-    @include padding();
 }
 
 .c-gallery--grid {

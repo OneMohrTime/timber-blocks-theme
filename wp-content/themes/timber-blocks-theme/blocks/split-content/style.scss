@@ -6,7 +6,6 @@
 @use "sass:color";
 
 .o-section.is-split-content {
-    @include padding();
 
     // screen at or above 900px
     @include media(">=medium") {
