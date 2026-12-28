@@ -1,0 +1,13 @@
+{# -- Component Variables -- #}
+
+{# {% set section = {} %} #}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-embed-form" id="{{ block.id }}">
+    <div class="c-form">
+        {% apply shortcodes %}
+            [wpforms id="{{ formId }}" title="false" description="false"]
+        {% endapply %}
+    </div>
+</section>
