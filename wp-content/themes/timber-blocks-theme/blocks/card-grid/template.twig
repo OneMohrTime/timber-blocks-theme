@@ -1,0 +1,19 @@
+{# -- Component Variables -- #}
+
+{# {% set section = {} %} #}
+
+{# -- Component Template -- #}
+
+<section class="o-section is-cards" id="{{ block.id }}">
+    <div class="swiper" data-module-swiper-cards>
+        <ul class="swiper-wrapper">
+            {% for card in cards %}
+                <li class="swiper-slide">
+                    {% include '_components/card.twig' with {
+                        params: card
+                    } only %}
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>

@@ -21,6 +21,7 @@ export default defineConfig({
         'google-map-style': 'wp-content/themes/timber-blocks-theme/blocks/google-map/style.scss',
         'accordion-style': 'wp-content/themes/timber-blocks-theme/blocks/accordion/style.scss',
         'call-to-action-style': 'wp-content/themes/timber-blocks-theme/blocks/call-to-action/style.scss',
+        'card-grid-style': 'wp-content/themes/timber-blocks-theme/blocks/card-grid/style.scss',
       },
       output: {
         entryFileNames: 'js/[name].js',

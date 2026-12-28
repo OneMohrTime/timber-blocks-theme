@@ -15,7 +15,8 @@
   },
   "attributes": {},
   "acf": {
-    "mode": "preview"
+    "mode": "preview",
+    "renderTemplate": "render.php"
   },
   "textdomain": "onemohrtime"
 }

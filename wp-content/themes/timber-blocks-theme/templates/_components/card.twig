@@ -12,9 +12,14 @@
 <div class="c-card">
 
     {% if this.image %}
+        {% set renderedImage = get_image(this.image) %}
         {% include '_elements/picture.twig' with {
             params: {
-                src: this.image,
+                src: renderedImage.src('thumbnail'),
+                srcset: renderedImage.srcset,
+                width: renderedImage.sizes.thumbnail.width,
+                height: renderedImage.sizes.thumbnail.height,
+                alt: renderedImage.alt,
                 ratio: '16:9'
             }
         } only %}
